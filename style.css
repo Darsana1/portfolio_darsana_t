@@ -1,0 +1,159 @@
+.main{
+ margin: 0;
+ font-family: "Poltawski Nowy", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-size: 20px;
+  font-style: normal;
+ background-color: rgba(26, 23, 23, 0.856);
+ color: #fff;
+}
+
+ html {
+      scroll-behavior: smooth; /* enables smooth scrolling */
+    }
+.sidebar,.offcanvas{
+ position: fixed;
+ top: 50px;
+ left: 15px;
+ width: 250px;
+ height: 400px;
+ background: rgba(26, 23, 23, 0.856);
+ padding: 20px 0;
+ border-radius: 12px;
+}
+.sidebar .nav-link,.offcanvas .nav-link{
+        margin-left: 15px;
+        color: grey;
+        font-size: 18px;                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                
+        margin-bottom: 15px ;
+        
+        transition: .8s;
+}
+.sidebar .nav-link:hover,.offcanvas .nav-link:hover
+{
+        color: white;
+    background-color: #374151;
+    border-radius: 8px;
+}
+.media{
+     
+        gap: 10px;
+        padding: 15px;
+}
+.media a{
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        background: rgb(96, 100, 95);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 18px;
+        text-decoration: none;
+        color: white;
+}
+.media a:hover{
+        background: radial-gradient(purple,pink)
+}
+
+.content,.about{
+        
+        
+        margin-bottom:150px;
+}
+
+.typing {
+  font-family: monospace;
+  white-space: nowrap;
+  overflow: hidden;
+  border-right: 2px solid rgb(68, 108, 153);
+  display: inline-block;
+  width: 0;
+  animation: typingLoop 6s steps(10, end) infinite, blink .7s infinite;
+}
+
+.content h1{
+  font-family: "Poltawski Nowy", serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-size: 50px;
+  font-style: italic;
+}
+.about .card{
+        width: 350px;
+        height: 450px;
+        /* margin-left: 250px; */
+        background: transparent;
+        align-items: center;
+        border-radius: 50px;
+        border-top: 5px solid whitesmoke;
+}
+.about button{
+  width: 300px;
+  margin-bottom: 20px;
+}
+
+.skill p {
+      margin: 0 0 8px;
+      font-weight: bold;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .progress {
+      background: #333;
+      border-radius: 20px;
+      overflow: hidden;
+      height: 12px;
+    }
+
+    .progress-bar {
+      height: 12px;
+      width: 0; /* Start collapsed */
+      background: linear-gradient(90deg, #8a9a9c, #c7d393);
+    }
+ .contact-box{
+   /* width: 750px; */
+   height: 450px;
+   background: rgba(78, 71, 71, 0.856);
+   color: rgb(247, 244, 241);
+ }
+   .contact-box input{
+    background: rgba(78, 71, 71, 0.856);
+    color: whitesmoke;
+   }
+   .contact-box input::placeholder{
+  color: white;       /* Change this to your preferred color */
+  opacity: 1;         /* Ensures full visibility (some browsers lower opacity by default) */
+}
+ 
+
+
+    /* Animation keyframes */
+    @keyframes fillBar {
+      from { width: 0; }
+      to   { width: var(--progress); }
+    }
+
+    /* Run animation only when .active is added */
+    .progress-bar.active {
+      animation: fillBar 2s ease forwards;
+    }
+
+    /* Custom widths + optional stagger delay */
+    .bar-1 { --progress: 95%; animation-delay: 0.3s; }
+    .bar-2 { --progress: 85%; animation-delay: 0.6s; }
+    .bar-3 { --progress: 80%; animation-delay: 0.9s; }
+    .bar-4 { --progress: 75%; animation-delay: 1.2s; }
+    .bar-5 { --progress: 70%; animation-delay: 1.5s; }
+@keyframes typingLoop {
+  0%   { width: 0; }
+  40%  { width: 16ch; } /* finished typing */
+  60%  { width: 16ch; } /* hold text for a moment */
+  100% { width: 0; }    /* erase back */
+}
+
+@keyframes blink {
+  50% { border-color: transparent; }
+}

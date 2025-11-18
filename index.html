@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    </script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"
+      rel="stylesheet"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poltawski+Nowy:ital,wght@0,400..700;1,400..700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="main">
+    
+     
+<nav class="navbar navbar-dark bg-dark d-md-none">
+  <div class="container-fluid">
+    <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileSidebar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+   
+  </div>
+</nav>
+
+<div class="container-fluid">
+  <div class="row">
+
+    <!-- Sidebar (desktop) -->
+    <div class="col-md-3 col-lg-2 d-none d-md-block mt-5">
+      <div class="sidebar">
+        <ul class="nav flex-column">
+          <li><a href="#home" class="nav-link active"><i class="fa-solid fa-house"></i> Home</a></li>
+          <li><a href="#about" class="nav-link"><i class="fa-solid fa-user"></i> About</a></li>
+          <li><a href="#skills" class="nav-link"><i class="fa-solid fa-file"></i> Skills</a></li>
+          <li><a href="#portfolio" class="nav-link"><i class="fa-solid fa-briefcase"></i> Portfolio</a></li>
+          
+          <li><a href="#contact" class="nav-link"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+        </ul>
+        <div class="media d-flex text-center mt-3">
+          <a href="mailto:darsanaunni777@gmail.com" target="_blank"><i class="fa-solid fa-envelope"></i></a>
+          <a href="https://www.instagram.com/dar_sana_dhar_ss"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.linkedin.com/in/darsana-t-b82174248/"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="https://github.com/Darsana1"><i class="fa-brands fa-github"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Offcanvas Sidebar (mobile) -->
+    <div class="offcanvas offcanvas-start bg-dark text-white" tabindex="-1" id="mobileSidebar">
+      <div class="offcanvas-header">
+      
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+      </div>
+      <div class="offcanvas-body">
+        <ul class="nav flex-column">
+          <li><a href="#home" class="nav-link active"><i class="fa-solid fa-house"></i> Home</a></li>
+          <li><a href="#about" class="nav-link"><i class="fa-solid fa-user"></i> About</a></li>
+          <li><a href="#skills" class="nav-link"><i class="fa-solid fa-file"></i> Skills</a></li>
+          <li><a href="#portfolio" class="nav-link"><i class="fa-solid fa-briefcase"></i> Portfolio</a></li>
+         
+          <li><a href="#contact" class="nav-link"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+        </ul>
+        <div class="media d-flex text-center mt-3">
+          <a href="mailto:darsanaunni777@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+          <a href="https://www.instagram.com/dar_sana_dhar_ss/
+"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.linkedin.com/in/darsana-t-b82174248/"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="https://github.com/Darsana1"><i class="fa-brands fa-github"></i></a>
+        </div>
+      </div>
+    </div>
+
+<!--  -->
+
+    <div id="home" class="content d-md-flex align-items-center justify-content-around col-md-9 col-lg-10 mt-5">
+      <div>
+        <h1 class="typing">
+          Hi, <br>I am
+          <span
+            style="
+             color: #f0f1e7;
+              text-shadow: 3px 3px 3px rgb(32, 141, 160);
+              font-size: 60px;
+            "
+            >Darsana T</span
+          >
+        </h1>
+        <h2>Python Full Stack Developer</h2>
+        <div class="d-flex mt-5">
+          <a href="Darsanaresumee.pdf"><button
+            type="button"
+            class="btn btn-outline-secondary rounded-pill btn-lg me-5"
+          >
+            Download CV
+          </button></a>
+         <a href="#contact"> <button
+            type="button"
+            class="btn btn-outline-secondary rounded-pill btn-lg"
+          >
+            Get In Touch
+          </button></a>
+        </div>
+      </div>
+      <img src="images/userrr.jpg" alt=""  width="300px" class="mt-5" data-aos="flip-left"
+     data-aos-easing="ease-out-cubic"
+     data-aos-duration="5000">
+    </div>
+
+    <div class="about mt-5 d-md-flex justify-content-end" id="about">
+      <!-- <div data-aos="fade-right"> -->
+      <div class="card me-md-5" data-aos="fade-right" data-aos-delay="100">
+        <img
+          src="images/userrr.jpg"
+          class="mt-5"
+          alt="..."
+          width="100px"
+          height="100px"
+          style="border-radius: 50%; border: 3px solid purple"
+        />
+        <div class="card-body">
+          <button type="button" class="btn btn-outline-light btn-lg" id="emailBtn">
+            darsanaunni777@gmail.com</button><br />
+          <button type="button" class="btn btn-outline-light btn-lg" id="phoneBtn">
+            +91 7994966552</button
+          ><br />
+          <button type="button" class="btn btn-outline-light btn-lg" id="mapBtn">
+            Palakkad, Kerala, India
+          </button>
+        </div>
+      </div>
+      <!-- </div> -->
+      <div
+        class="about-me col-md-5 mt-3"
+        
+        data-aos="fade-left"
+        data-aos-delay="100"
+      >
+        <h2 style="
+              color: #f0f1e7;
+              text-shadow: 3px 3px 3px rgb(32, 141, 160);font-size: 50px;">ABOUT ME</h2>
+        <p>
+          Hello! I'm <strong>Darsana T</strong>, a passionate and creative web
+          developer with a strong interest in building modern, user-friendly,
+          and responsive websites. I enjoy turning ideas into digital
+          experiences with clean design and efficient code. I specialize in
+          <strong>HTML, CSS, JavaScript, and Bootstrap</strong> for front-end
+          development, and I'm constantly learning new technologies to improve
+          my skills. When I'm not coding, you'll find me exploring design
+          trends, learning new tools, or working on side projects that push my
+          creativity.
+        </p>
+      </div>
+    </div>
+
+    <!-- Skills -->
+
+    <div class="skills col-md-9 align-items-center ms-auto mb-5"  id="skills">
+      <h2 class="text-center" style="
+             color: #f0f1e7;
+              text-shadow: 3px 3px 3px rgb(32, 141, 160);font-size: 50px;">Skills</h2>
+
+               <section >
+    <div class="skill">
+      <p>HTML/CSS <span>95%</span></p>
+      <div class="progress">
+        <div class="progress-bar bar-1"></div>
+      </div>
+    </div>
+
+    <div class="skill">
+      <p>JavaScript <span>85%</span></p>
+      <div class="progress">
+        <div class="progress-bar bar-2"></div>
+      </div>
+    </div>
+
+    
+
+    <div class="skill">
+      <p>Node.js <span>75%</span></p>
+      <div class="progress">
+        <div class="progress-bar bar-4"></div>
+      </div>
+    </div>
+
+    <div class="skill">
+      <p>Python <span>70%</span></p>
+      <div class="progress">
+        <div class="progress-bar bar-5"></div>
+      </div>
+    </div>
+  </section>
+
+    </div>
+
+    <!-- Potfolio -->
+
+       <div class="portfolio col-md-9 align-items-center ms-auto mb-5" id="portfolio">
+        <h2 class="text-center" style="
+              color: #f0f1e7;
+              text-shadow: 3px 3px 3px rgb(32, 141, 160);font-size: 50px;">Portfolio</h2>
+
+
+       <div class="row row-cols-1 row-cols-md-3 g-4">
+  <div class="col">
+    <div class="card" data-aos="flip-right">
+      <img src="images/ScreenShot Tool -20251008145300.png" class="btn1" 
+      height="250px" alt="...">
+      <div class="card-body card-cont" style="display: none;">
+        <div class="d-flex justify-content-between"> <h5 class="card-title text-danger">RedStore Ecommerce</h5>
+          <a href="https://redstore-darsana.netlify.app/"><i class="fa-solid fa-up-right-from-square text-info"> </i></a></div>
+        <h6 class="text-success">Languages used:</h6>
+        <img src="images/html.png" alt="" width="35px" height="35px" class="rounded-pill">
+        <img src="images/boot.jpg" alt="" width="35px" height="35px" class="rounded-pill">
+        <img src="images/csss3.png" alt="" width="35px" height="35px" class="rounded-pill">
+      </div>
+      
+    </div>
+  </div>
+  <div class="col">
+    <div class="card" data-aos="flip-right">
+      <img src="images/ScreenShot Tool -20251008145300.png" class="btn1" 
+      height="250px" alt="...">
+      <div class="card-body card-cont" style="display: none;">
+        <div class="d-flex justify-content-between"> <h5 class="card-title text-danger">RedStore Ecommerce</h5>
+          <a href="https://redstore-darsana.netlify.app/"><i class="fa-solid fa-up-right-from-square text-info"> </i></a></div>
+        <h6 class="text-success">Languages used:</h6>
+        <img src="images/html.png" alt="" width="35px" height="35px" class="rounded-pill">
+        <img src="images/boot.jpg" alt="" width="35px" height="35px" class="rounded-pill">
+        <img src="images/csss3.png" alt="" width="35px" height="35px" class="rounded-pill">
+      </div>
+      
+    </div>
+  </div>
+  <div class="col">
+    <div class="card" data-aos="flip-right">
+      <img src="images/ScreenShot Tool -20251008145300.png" class="btn1" 
+      height="250px" alt="...">
+      <div class="card-body card-cont" style="display: none;">
+        <div class="d-flex justify-content-between"> <h5 class="card-title text-danger">RedStore Ecommerce</h5>
+          <a href="https://redstore-darsana.netlify.app/"><i class="fa-solid fa-up-right-from-square text-info"> </i></a></div>
+        <h6 class="text-success">Languages used:</h6>
+        <img src="images/html.png" alt="" width="35px" height="35px" class="rounded-pill">
+        <img src="images/boot.jpg" alt="" width="35px" height="35px" class="rounded-pill">
+        <img src="images/csss3.png" alt="" width="35px" height="35px" class="rounded-pill">
+      </div>
+      
+    </div>
+  </div>
+  <div class="col">
+    <div class="card" data-aos="flip-right">
+      <img src="images/ScreenShot Tool -20251008145300.png" class="btn1" 
+      height="250px" alt="...">
+      <div class="card-body card-cont" style="display: none;">
+        <div class="d-flex justify-content-between"> <h5 class="card-title text-danger">RedStore Ecommerce</h5>
+          <a href="https://redstore-darsana.netlify.app/"><i class="fa-solid fa-up-right-from-square text-info"> </i></a></div>
+        <h6 class="text-success">Languages used:</h6>
+        <img src="images/html.png" alt="" width="35px" height="35px" class="rounded-pill">
+        <img src="images/boot.jpg" alt="" width="35px" height="35px" class="rounded-pill">
+        <img src="images/csss3.png" alt="" width="35px" height="35px" class="rounded-pill">
+      </div>
+      
+    </div>
+  </div>
+  <div class="col">
+    <div class="card" data-aos="flip-right">
+      <img src="images/ScreenShot Tool -20251008145300.png" class="btn1" 
+      height="250px" alt="...">
+      <div class="card-body card-cont" style="display: none;">
+        <div class="d-flex justify-content-between"> <h5 class="card-title text-danger">RedStore Ecommerce</h5>
+          <a href="https://redstore-darsana.netlify.app/"><i class="fa-solid fa-up-right-from-square text-info"> </i></a></div>
+        <h6 class="text-success">Languages used:</h6>
+        <img src="images/html.png" alt="" width="35px" height="35px" class="rounded-pill">
+        <img src="images/boot.jpg" alt="" width="35px" height="35px" class="rounded-pill">
+        <img src="images/csss3.png" alt="" width="35px" height="35px" class="rounded-pill">
+      </div>
+      
+    </div>
+  </div>
+
+  
+  
+  </div>
+            </div>
+
+            <!-- contact -->
+
+            <div class="contact col-md-9 align-items-center ms-auto mb-5" id="contact">
+                       <h2 class="text-center" style="
+              color: #f0f1e7;
+              text-shadow: 3px 3px 3px rgb(32, 141, 160);font-size: 50px;">Contact</h2>  
+              <div class="shadow-lg p-3 mb-5  rounded contact-box align-items-center mt-5 col-md-9 text-center">
+                <h2 style="
+              color:rgb(192, 189, 181)">Get In Touch</h2>
+                <form action="">
+                  <div class="row mt-3 p-4">
+  <div class="col p-2">
+    <input type="text" class="form-control" placeholder="Your name" aria-label="First name">
+  </div>
+  <div class="col p-2">
+    <input type="text" class="form-control" placeholder="Your Email" aria-label="Last name">
+  </div>
+   <div class="col-12 mt-3 p-2">
+   
+    <input type="text" class="form-control" id="inputAddress" placeholder="subject">
+  </div>
+  <div class="form-floating mt-3 p-2">
+  <textarea class="form-control" placeholder="Leave a comment here" id="floatingTextarea2" style="height: 100px;background: rgba(78, 71, 71, 0.856); ;"></textarea>
+  <label for="floatingTextarea2" style="color: white;">Comments</label>
+</div>
+<div class="d-grid col-6 mx-auto mt-3">
+  <button class="btn btn-light rounded-pill text-primary fs-3" type="button">Send Message</button>
+</div>
+</div>
+                </form> 
+              </div>
+              
+            </div>
+
+    <!-- aos -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script>
+      AOS.init({
+        duration: 3000, // animation duration in ms
+        once: true, // animation runs only once
+      });
+    </script>
+
+    <script>
+    // Select all progress bars
+    const progressBars = document.querySelectorAll(".progress-bar");
+    const skillsSection = document.getElementById("skills");
+    let animated = false; // Prevent multiple runs
+
+    function checkScroll() {
+      const sectionTop = skillsSection.offsetTop;
+      const sectionHeight = skillsSection.offsetHeight;
+      const scrollY = window.scrollY;
+      const windowHeight = window.innerHeight;
+
+      // Check if section is visible in viewport
+      if (!animated && scrollY + windowHeight > sectionTop + sectionHeight / 4) {
+        progressBars.forEach(bar => {
+          bar.classList.add("active"); // Trigger CSS animation
+        });
+        animated = true;
+        window.removeEventListener("scroll", checkScroll);
+      }
+    }
+
+    // Run on scroll
+      window.addEventListener("scroll", checkScroll);
+
+      $(document).ready(function() {
+        $('.btn1').click(function(){
+         $(this).closest('.card').find('.card-cont').slideToggle(1600);
+        });
+      });
+
+        // Close offcanvas & smooth scroll
+
+
+  $(document).ready(function() {
+    $('.offcanvas a').on('click', function(e) {
+      // Prevent default jump
+      e.preventDefault();
+
+      // Get target section ID (like #about)
+      var target = $(this).attr('href');
+
+      // Close offcanvas
+      var offcanvasElement = $('.offcanvas');
+      var bsOffcanvas = bootstrap.Offcanvas.getInstance(offcanvasElement[0]);
+      bsOffcanvas.hide();
+
+      // Delay scroll a bit until sidebar closes
+      setTimeout(function() {
+        $('html, body').animate({
+          scrollTop: $(target).offset().top
+        }, 600);
+      }, 300); // delay 300ms for smoothness
+    });
+  });
+        
+  </script>
+
+  </body>
+</html>
